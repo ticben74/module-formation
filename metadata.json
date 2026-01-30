@@ -1,0 +1,8 @@
+{
+  "name": "Maghroum'IN Training Portal",
+  "description": "A comprehensive practical training module for laboratory managers covering project management, cultural assets, and digital valorization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
